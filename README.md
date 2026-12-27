@@ -28,7 +28,7 @@ The project explores different classification algorithms to identify the most su
 
 ---
 
-## 📊 Dataset Information
+##  Dataset Information
 
 | Property | Description |
 |----------|-------------|
@@ -72,7 +72,7 @@ This imbalance creates challenges when predicting minority classes, particularly
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 ### Programming Language
 - Python
@@ -125,7 +125,7 @@ TF-IDF (Term Frequency-Inverse Document Frequency) converts textual information 
 
 ---
 
-## 🤖 Machine Learning Models
+##  Machine Learning Models
 
 The following models were evaluated:
 
@@ -139,7 +139,7 @@ Balanced class weights were introduced to reduce the impact of class imbalance.
 
 ---
 
-## 📈 Model Performance Comparison
+##  Model Performance Comparison
 
 | Model | Accuracy | Macro F1 | MAE | RMSE |
 |-------|----------|----------|-----|------|
@@ -192,7 +192,7 @@ Therefore, the untuned Balanced SGDClassifier was retained as the preferred mode
 
 ---
 
-## 📊 Classification Report
+##  Classification Report
 
 The tuned SGDClassifier produced the following results:
 
@@ -289,7 +289,7 @@ Rating-Prediction/
 
 ---
 
-## 🚀 Installation and Setup
+##  Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -369,7 +369,7 @@ Predictions may be less reliable for text containing vocabulary or patterns not 
 
 ---
 
-## 🎯 Key Learnings
+##  Key Learnings
 
 Through this project, I gained practical experience in:
 
@@ -377,7 +377,6 @@ Through this project, I gained practical experience in:
 - Converting textual data into numerical features.
 - Handling large datasets with sparse feature matrices.
 - Training and comparing multiple classification algorithms.
-- Addressing imbalanced multiclass classification.
 - Evaluating models using multiple performance metrics.
 - Performing hyperparameter optimization.
 - Understanding the tradeoff between accuracy and macro F1.
